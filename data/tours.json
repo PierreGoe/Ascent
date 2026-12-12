@@ -1,8 +1,21 @@
 {
   "user_id": "1939029710958",
   "display_name": "Charles GOEMANS",
-  "fetched_at": "2026-12-11T23:01:41.856670",
+  "fetched_at": "2026-12-12T21:48:28.571262",
   "tours": [
+    {
+      "id": "3422579283",
+      "name": "de Pérenchies à Oost-Cappel",
+      "date": "2026-12-11T08:08:42.790+01:00",
+      "sport": "touringbicycle",
+      "duration_s": 88355,
+      "time_h": 24,
+      "time_m": 32,
+      "distance_km": 110.0,
+      "speed_kmh": 17.8,
+      "ascent_m": 718,
+      "descent_m": 709
+    },
     {
       "id": "3402489564",
       "name": "de Pérenchies à Bois-Grenier",
