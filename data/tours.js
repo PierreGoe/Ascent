@@ -2,7 +2,7 @@
 const KOMOOT_DATA = {
   "user_id": "1939029710958",
   "display_name": "Charles GOEMANS",
-  "fetched_at": "2027-01-01T14:42:52.572659",
+  "fetched_at": "2027-01-02T13:16:05.771611",
   "tours": [
     {
       "id": "3422579283",
